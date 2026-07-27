@@ -4,3 +4,7 @@ du -hsx * | sort -rh | head -10
 ~~~
 
 
+Find Specific route or file 
+~~~bash
+find / -name <file-or-folder>
+~~~
